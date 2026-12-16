@@ -2,7 +2,7 @@ class CmuxRc < Formula
   desc "Open the Claude Code tmux sessions of a remote host in cmux"
   homepage "https://github.com/le-berre/cmux-rc"
   url "https://github.com/le-berre/cmux-rc/archive/refs/tags/v0.1.0.tar.gz"
-  sha256 "0000000000000000000000000000000000000000000000000000000000000000"
+  sha256 "fd151c276563a3aabfce1c6f39170528ca380202f975c3386bde20522a62f05b"
   license "MIT"
 
   depends_on "jq"
