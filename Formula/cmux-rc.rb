@@ -10,7 +10,7 @@ class CmuxRc < Formula
 
   def install
     bin.install "bin/cmux-rc"
-    pkgshare.install "share/cmux-rc/tmux-win"
+    pkgshare.install Dir["share/cmux-rc/*"]
     pkgshare.install "config.example"
   end
 
